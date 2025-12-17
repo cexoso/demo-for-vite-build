@@ -1,0 +1,6 @@
+{
+  "name": "b",
+  "dependencies": {
+    "lodash-es": "4.17.20"
+  }
+}
